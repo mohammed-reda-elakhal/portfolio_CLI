@@ -1,0 +1,250 @@
+Project: Interactive Portfolio (Terminal + Story Game)
+1. Objective / الهدف
+نصايبو Portfolio مبتكر ماشي كلاسيكي.
+
+
+يجمع بين Terminal Style و Story / Game Style باش يعطي تجربة فريدة للزائر.
+
+
+الهدف هو:
+
+
+نبرز الكرييتيفيتي ديالك كمطور
+
+
+نبينو المشاريع بطريقة ممتعة
+
+
+نسهل للناس التواصل معاك أو توظيفك
+
+
+
+2. Pages / Sections
+A. Terminal Landing Page
+Background كحل
+
+
+Terminal UI فالنص
+
+
+Commands متاحة:
+
+
+help → يطلع لائحة الكوموند
+
+
+about → Text بسيط على حياتك ومسارك
+
+
+projects → يوري Projects فـ Style Table Terminal
+
+
+contact → يوري Info تواصل سريعة
+
+
+start → يدخل للـ Story Mode
+
+
+B. Story Game Mode (Scrolling Adventure)
+4 Levels رئيسية:
+
+
+Level 1: Learning Coding
+
+
+Character صغير كيتعلم
+
+
+Text: بداية رحلتك مع البرمجة
+
+
+Animation: كتب + Laptop + Code Editor
+
+
+Level 2: First Projects
+
+
+ورشة فيها Projects ديالك كـ Cards Animated
+
+
+Click → يطلع Popup بتفاصيل المشروع (Tech Stack + Link)
+
+
+Level 3: Freelance / Client Work
+
+
+مدينة أو مكتب فيه Client Animation
+
+
+Text: أول خدمة أو أول نجاح مهم
+
+
+Animation بحال Delivery Bike = ربط مع مشروع التوصيل
+
+
+Level 4: Contact / Hire Me
+
+
+Boss Level = باب كبير فيه CTA باش يتواصلو معاك
+
+
+Form أو Email Buttons
+
+
+
+3. Features / الوضائف
+Terminal Mode
+
+
+Commands Interactive
+
+
+Typing Animation باش يحس الزائر كأنه كيتكلم مع Terminal حقيقي
+
+
+Keyboard Navigation: Enter يجاوب، Up/Down History
+
+
+Story Mode
+
+
+Scrolling Interactive Adventure
+
+
+Smooth Animations (Framer Motion أو GSAP)
+
+
+Projects Cards مع Popup Details
+
+
+CTA واضح للتواصل
+
+
+Responsive Design
+
+
+شغال فـ PC + Tablet + Mobile
+
+
+Terminal يتحول لواجهة صغيرة فالموبايل مع نفس الإحساس
+
+
+Performance & SEO
+
+
+Fast Loading (Next.js SSR)
+
+
+Meta Tags باش البورتفوليو يكون قابل للبحث
+
+
+
+4. Data / المحتوى اللازم
+باش ما نوقفوش وسط الطريق، خاصنا نوجدو هاد المحتوى:
+About Info
+
+
+نص قصير (2-3 جمل) يقدّمك
+
+
+نص مفصل لقصة الرحلة فـ Story Mode
+
+
+Projects
+
+
+3–6 Projects مهمة
+
+
+لكل Project:
+
+
+اسم
+
+
+صورة (Screenshot)
+
+
+Tech Stack
+
+
+وصف قصير
+
+
+رابط Live أو GitHub
+
+
+Contact
+
+
+Email
+
+
+LinkedIn
+
+
+GitHub
+
+
+أو Form
+
+
+Visual Assets
+
+
+Icon/Logo صغير ديالك
+
+
+Pixel Art Character أو Illustration بسيط
+
+
+
+5. Tech Stack
+Frontend: Next.js 13 + Tailwind CSS
+
+
+Animations: Framer Motion + GSAP
+
+
+Terminal: React Terminal UI (Customizable)
+
+
+Story Game: SVG + Motion / أو 2D Canvas بسيط
+
+
+Optional: Supabase باش نضيف Analytics أو CMS مستقبلاً
+
+
+
+6. Workflow / مراحل التطوير
+Setup Project & Design Wireframe
+
+
+Build Terminal UI + Commands
+
+
+Build Story Game Scrolling
+
+
+Integrate Projects & Data
+
+
+Add Animations + Transitions
+
+
+SEO + Deployment (Vercel)
+
+
+
+دابا باش نطلقو الخدمة مزيان، خاصنا نوجد:
+✅ لائحة المشاريع + الصور ديالهم + Tech Stack
+
+
+✅ نص قصير لـ About
+
+
+✅ Story Text مقسم على 4 Levels
+
+
+✅ Contact Info
+
